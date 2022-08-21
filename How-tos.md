@@ -26,4 +26,4 @@
 
 # Add a custom autoreply to your google form
 
-[Follow these steps]()
+[Follow these steps](https://github.com/incotroceni/incotroceni.github.io/wiki/Add-a-custom-autoreply-to-your-google-form)
